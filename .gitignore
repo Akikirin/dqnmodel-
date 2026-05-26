@@ -1,7 +1,9 @@
-# Generated run outputs (ignore by default; allow pinned run below)
+# Generated run outputs (ignore by default; allow pinned runs below)
 outputs/*
 !outputs/run_20260521_165154/
 !outputs/run_20260521_165154/**
+!outputs/run_20260521_164252/
+!outputs/run_20260521_164252/**
 
 # Empty nested git init stubs (separate repos)
 dqnmodel/
