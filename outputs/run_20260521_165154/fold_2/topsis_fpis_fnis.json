@@ -1,0 +1,32 @@
+{
+  "criteria": [
+    "sensory_satisfaction",
+    "visual_appeal",
+    "employee_knowledge",
+    "operational_complexity"
+  ],
+  "criteria_display": [
+    "sense_satisfaction",
+    "visual_appeal_score",
+    "worker_knowledge",
+    "accessibility_complexity"
+  ],
+  "weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "FPIS": [
+    0.03647480239527688,
+    0.03542387923109291,
+    0.03844138700010115,
+    0.0
+  ],
+  "FNIS": [
+    0.00298888575990939,
+    0.000747007442165111,
+    0.00235809994571725,
+    0.04223639666842176
+  ]
+}

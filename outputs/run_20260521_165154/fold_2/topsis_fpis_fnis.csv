@@ -1,0 +1,5 @@
+criterion,criterion_label,FPIS,FNIS,criterion_type
+sensory_satisfaction,sense_satisfaction,0.03647480239527688,0.00298888575990939,benefit
+visual_appeal,visual_appeal_score,0.03542387923109291,0.000747007442165111,benefit
+employee_knowledge,worker_knowledge,0.03844138700010115,0.00235809994571725,benefit
+operational_complexity,accessibility_complexity,0.0,0.04223639666842176,cost

@@ -1,5 +1,7 @@
-# Generated run outputs (large CSV/JSON artifacts)
-outputs/
+# Generated run outputs (ignore by default; allow pinned run below)
+outputs/*
+!outputs/run_20260521_165154/
+!outputs/run_20260521_165154/**
 
 # Empty nested git init stubs (separate repos)
 dqnmodel/
