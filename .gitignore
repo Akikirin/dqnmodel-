@@ -1,0 +1,30 @@
+# Generated run outputs (large CSV/JSON artifacts)
+outputs/
+
+# Empty nested git init stubs (separate repos)
+dqnmodel/
+DQN-Meta/
+Untitled
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.pem

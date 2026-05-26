@@ -1,0 +1,30 @@
+{
+  "created": "2026-05-20",
+  "purpose": "Lightweight baseline record before slate-5 work (full backup = run_phase0_backup.ps1)",
+  "latest_run": "outputs/run_20260520_150307",
+  "git_branch_planned": "baseline/single-product-topsis-20260520",
+  "git_tag_planned": "v1-single-product-baseline",
+  "analysis_summary": {
+    "n_customers": 50,
+    "n_products": 150,
+    "train_reward_mean": 19.175136392182672,
+    "test_reward_mean": 18.51680985661006,
+    "test_topsis_alignment": 0.315,
+    "integration_mode": "full_fusion",
+    "topsis_score_saturation_pct": 0.0,
+    "topsis_mean_score_spread": 1.0,
+    "topsis_n_tied_at_top": 1.0
+  },
+  "core_source_files": [
+    "src/fuzzy_topsis.py",
+    "src/environment.py",
+    "src/dqn_agent.py",
+    "src/integration.py",
+    "src/analysis_core.py",
+    "src/config.py",
+    "src/data.py",
+    "src/fuzzy_rules.py",
+    "app.py"
+  ],
+  "note": "Run .\\run_phase0_backup.ps1 for git tag + full folder copy to dqn-fuzzy-recommendation_backup_20260520"
+}
